@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head><meta name="robots" content="noindex">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenToonz</title>
+  <meta name="description" content="OpenToonz - Programa de código abierto para producción de animación">
+  <meta name="theme-color" content="#4fae48">
+  <link rel="canonical" href="https://opentoonz.github.io/es/">
+  <link rel="alternate" hreflang="ja" href="https://opentoonz.github.io/">
+  <link rel="alternate" hreflang="en" href="https://opentoonz.github.io/e/">
+  <link rel="alternate" hreflang="es" href="https://opentoonz.github.io/es/">
+  <link rel="alternate" hreflang="fa" href="https://opentoonz.github.io/fa/">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="../img/favicon.ico">
+  <meta property="og:title" content="OpenToonz">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="OpenToonz - Programa de código abierto para producción de animación">
+  <meta property="og:url" content="https://opentoonz.github.io/es/">
+  <meta property="og:image" content="https://opentoonz.github.io/e/img/ogp_e.jpg">
+  <meta property="og:site_name" content="OpenToonz">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+1:wght@400;500;700&family=Yusei+Magic&amp;display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script defer src="../js/peg.js"></script>
+  <script defer src="../js/stage.js"></script>
+  <script defer src="../js/site.js"></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="bar">
+  <a class="bar_logo" href="./index.html"><img src="../img/logo.svg" width="85" height="85" alt=""><span>OpenToonz</span></a>
+  <nav class="bar_nav" id="menu" aria-label="Menú">
+    <ul class="bar_links">
+      <li><a href="#about">Acerca de</a></li>
+      <li><a href="#point">Características</a></li>
+      <li><a href="#function">Funciones</a></li>
+      <li><a href="usecase.html">Casos de Estudio</a></li>
+      <li><a href="#download">Descargar</a></li>
+      <li><a href="#faq">FAQs</a></li>
+    </ul>
+    <ul class="bar_langs" aria-label="Idioma">
+      <li><a href="../index.html" hreflang="ja" lang="ja" data-hint="このサイトは日本語でもご覧いただけます。" data-go="日本語で見る" data-close="閉じる">日本語</a></li>
+      <li><a href="../e/index.html" hreflang="en" lang="en" data-hint="This site is also available in English." data-go="View in English" data-close="Close">English</a></li>
+      <li><a href="../es/index.html" hreflang="es" lang="es" aria-current="true" data-hint="Este sitio también está disponible en español." data-go="Ver en español" data-close="Cerrar">Español</a></li>
+      <li><a href="../fa/index.html" hreflang="fa" lang="fa" data-hint="این سایت به فارسی هم در دسترس است." data-go="مشاهده به فارسی" data-close="بستن">فارسی</a></li>
+    </ul>
+  </nav>
+  <a class="bar_menu" href="#foot" data-close="Cerrar">Menú</a>
+</header>
+<main id="main">
+<section class="hero">
+  <canvas class="hero_art" aria-hidden="true"></canvas>
+  <h1 class="hero_title" dir="ltr" aria-label="OpenToonz"><span class="word" aria-hidden="true"><span>O</span><span>p</span><span>e</span><span>n</span></span><span class="word" aria-hidden="true"><span>T</span><span>o</span><span>o</span><span>n</span><span>z</span></span></h1>
+  <div class="hero_base">
+    <p class="hero_tag">Programa de código abierto para producción de animación</p>
+    <div class="hero_cta">
+      <a class="cel" href="download/opentoonz.html" data-os>Descargar</a>
+      <span>Gratis, para Windows y macOS</span>
+    </div>
+    <p class="hero_note" aria-hidden="true">Toca una letra y Peg saltará hasta ella</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="holes" aria-hidden="true"><i></i><i></i><i></i></div>
+  <h2>Acerca de OpenToonz</h2>
+  <div class="about_lead">
+    <p class="big">Este es un programa para producir dibujos animados en 2D.</p>
+    <p>Está basado en el programa "Toonz", que fue desarrollado en Italia por Digital Video S.p.A., personalizado luego por Studio Ghibli, y que ha sido utilizado para crear sus trabajos durante muchos años. Dwango ha lanzado el proyecto OpenToonz, en colaboración con Digital Video y Studio Ghibli.</p>
+  </div>
+  <ul class="about_more">
+    <li>Este programa puede ser utilizado por cualquier persona sin ningún costo, sin importar si el propósito de tal uso fuera o no comercial.</li>
+    <li>El programa se encuentra disponible como código abierto, de manera que los usuarios puedan modificarlo libremente.</li>
+    <li>Apuntamos a desarrollar una nueva plataforma que permita conectar la investigación académica con la producción de animación de vanguardia.</li>
+  </ul>
+</section>
+
+<section class="point" id="point">
+  <h2>Características</h2>
+  <canvas class="stroll" aria-hidden="true"></canvas>
+  <div class="point_grid">
+    <article>
+      <h3>¿Cómo ha sido utilizado por Studio Ghibli?</h3>
+      <p>Desde que el programa "Toonz", que es el precursor de OpenToonz, fue inicialmente utilizado para algunas tomas de Princess Mononoke, ha sido usado en los procesos de entintado y pintado, diseño de color y composición digital(*) en casi todos los trabajos de Studio Ghibli. Luego de "Arrietty/The Secret World of Arrietty", éste fue personalizado dentro de la compañía y evolucionó para mejorar su usabilidad, de acuerdo a su estilo de producción.</p>
+      <p class="note">(*) Entintado y pintado, diseño de color y composición digital: Procesos que abarcan desde el escaneo de los dibujos hechos a mano, hasta la producción de la imagen final</p>
+    </article>
+    <article>
+      <h3>Código abierto, para ser usado libremente por cualquiera</h3>
+      <p>El código fuente de OpenToonz puede ser modificado libremente, con base en su licencia de uso(*). Puede ser utilizado por cualquiera, libre de costos, sin importar si su uso fuera comercial o no. Puede ser usado en todo tipo de escenarios, tales como la producción profesional de animación, producción amateur o en escuelas.</p>
+      <p class="note">(*) Para obtener más información acerca de la licencia del programa (instalador), ver los términos de uso de OpenToonz. Su código fuente se encuentra disponible bajo los términos de la licencia New BSD.</p>
+    </article>
+    <article>
+      <h3>Funciones para necesidades específicas</h3>
+      <p>OpenToonz se encuentra equipado con funciones únicas que han sido repetidamente mejoradas en base a las opiniones de los animadores, incluyendo la herramienta de escaneo "GTS" especializada en animación, que fue desarrollada dentro de Studio Ghibli. Por más detalles, ver "Introducción a las funciones únicas de OpenToonz" más abajo.</p>
+    </article>
+    <article>
+      <h3>Kit de desarrollo de efectos (SDK)</h3>
+      <p>El nuevo SDK desarrollado por Dwango es un sistema de plug-ins de efectos para el procesamiento de imágenes en OpenToonz. Mediante el uso del SDK, cualquiera puede agregar efectos a OpenToonz. Los investigadores gráficos pueden recibir una rápida respuesta de parte de los artistas en el propio lugar de trabajo, al desarrollar y entregar sus productos en forma de plug-ins de efectos.</p>
+    </article>
+  </div>
+</section>
+
+<section class="shot" id="function">
+  <div class="shot_stage">
+    <canvas role="img" aria-label="Una toma de un personaje caminando, desde el boceto hasta la pantalla de cine, pasando por escaneo, pintura, cinematografía y efectos"></canvas>
+    <ol class="xsheet">
+      <li><a href="#step-draw">Dibujo</a></li>
+      <li><a href="#step-scan">Escaneo</a></li>
+      <li><a href="#step-paint">Pintura</a></li>
+      <li><a href="#step-comp">Cinematografía</a></li>
+      <li><a href="#effect">Efectos</a></li>
+      <li><a href="#step-show">Proyección</a></li>
+    </ol>
+    <button class="cue" type="button" aria-pressed="false" aria-label="Pasar al segundo rollo" tabindex="-1"></button>
+  </div>
+  <div class="shot_steps">
+    <div class="step step-title" id="step-draw" data-p="0.35">
+      <h2>Funciones</h2>
+      <button class="onion" type="button" aria-pressed="false">Papel cebolla</button>
+    </div>
+    <article class="step sheet" id="step-scan" data-p="1.5">
+      <h3>GTS, una herramienta de escaneado desarrollada por Studio Ghibli</h3>
+      <ul>
+        <li>Permite realizar un escaneo secuencial de forma eficiente de acuerdo a los números de intermedios de animación.</li>
+        <li>Compatible con 4 modos de escaneo.(blanco y negro, en colores, con o sin binarización)</li>
+        <li>Es posible guardar las opciones de escaneo. Es posible reproducir los procesos cuando es necesario reescanear algunas tomas.</li>
+        <li>Compatible con el estándar TWAIN.</li>
+      </ul>
+      <img src="../img/function_img01.png" width="510" height="262" loading="lazy" decoding="async" alt="">
+    </article>
+    <article class="step sheet" id="step-paint" data-p="2.55">
+      <h3>Pintura digital</h3>
+      <ul>
+        <li>Es posible utilizar líneas con suavizado de bordes.</li>
+        <li>Como los datos de pintura son independientes de los de la paleta, es sencillo pintar con colores provisorios.</li>
+        <li>Funcionamiento fluido, aún al usar imágenes de alta definición</li>
+      </ul>
+      <div class="paints" role="group" aria-label="Elige un color para repintar">
+        <button type="button" data-paint="#ffc93c|#e8982a|#e8452c" style="--c:#ffc93c;--s:#e8982a" aria-pressed="true"><span>Amarillo</span></button>
+        <button type="button" data-paint="#ff9fb2|#e06b8b|#2f7fd8" style="--c:#ff9fb2;--s:#e06b8b" aria-pressed="false"><span>Rosa</span></button>
+        <button type="button" data-paint="#8fd3f0|#55a4d3|#e8452c" style="--c:#8fd3f0;--s:#55a4d3" aria-pressed="false"><span>Celeste</span></button>
+        <button type="button" data-paint="#a9dc6c|#6fae45|#7a4fd0" style="--c:#a9dc6c;--s:#6fae45" aria-pressed="false"><span>Verde claro</span></button>
+        <button type="button" data-paint="#ffffff|#d5e4d8|#e8452c" style="--c:#ffffff;--s:#d5e4d8" aria-pressed="false"><span>Blanco papel</span></button>
+      </div>
+      <img src="../img/function_img02.png" width="428" height="279" loading="lazy" decoding="async" alt="">
+    </article>
+    <article class="step sheet" id="step-comp" data-p="3.92">
+      <h3>Cinematografía</h3>
+      <ul>
+        <li>Equipado con una interfaz con planilla de exposición o línea de tiempo.</li>
+        <li>Permite crear efectos de forma sencilla, usando el diagrama de nodos de la interfaz.</li>
+        <li>Permite manipular las imágenes usando su escala real (tomando en cuenta su resolución en ppp) en unidades como milímetros, pulgadas, etc.)</li>
+        <li>Es posible incorporar más efectos por medio de plug-ins.</li>
+      </ul>
+      <img src="../img/function_img03.png" width="400" height="331" loading="lazy" decoding="async" alt="">
+    </article>
+    <article class="step sheet" id="effect" data-p="4.06">
+      <h2>Efectos</h2>
+      <p>Los efectos desarrollados por el equipo de investigación y desarrollo de Dwango también han sido liberados. Esto incluye efectos para cambiar de forma automática el estilo de las imágenes mediante la aplicación de tecnología de aprendizaje profundo o efectos como el que permite producir una incidencia de la luz, al estilo de la que se producía en trabajos clásicos, de antes de la digitalización de los entornos de producción.</p>
+      <h3>Estilización de imágenes</h3>
+      <img src="../img/effect_img01.png" width="455" height="276" loading="lazy" decoding="async" alt="">
+    </article>
+    <article class="step sheet" id="step-light" data-p="4.56">
+      <h3>Efecto de luz incidente</h3>
+      <img src="../img/effect_img02.png" width="292" height="276" loading="lazy" decoding="async" alt="">
+    </article>
+    <article class="step sheet" id="step-glass" data-p="4.8">
+      <h3>Distorsión ondulada</h3>
+      <img src="../img/effect_img03.png" width="292" height="276" loading="lazy" decoding="async" alt="">
+    </article>
+    <article class="step sheet" id="step-other" data-p="5.0">
+      <h3>Otras características</h3>
+      <ul>
+        <li>Compatible con imágenes vectoriales y de mapa de bits.</li>
+        <li>Es capaz de convertir secuencias de imágenes binarizadas en color al formato de imagen de OpenToonz, para asegurar la compatibilidad con flujos de trabajo ya existentes.</li>
+        <li>Su interfaz se encuentra disponible en Español.</li>
+      </ul>
+      <img src="../img/function_img04.png" width="403" height="278" loading="lazy" decoding="async" alt="">
+    </article>
+    <div class="step step-show" id="step-show" data-p="6"></div>
+  </div>
+</section>
+
+<section class="films" id="films">
+  <div class="films_head">
+    <h2>Casos de Estudio</h2>
+    <a class="more" href="usecase.html">Ver todos los casos en detalle</a>
+  </div>
+  <div class="reel" tabindex="0" role="group" aria-label="Casos de Estudio">
+    <ul>
+      <li style="--ar:1.861;--nh:720px"><a href="usecase.html#work-flowersthief">
+        <img src="../img/thumb/2025_1_flowersthief_2.webp" width="1340" height="720" loading="lazy" decoding="async" alt="">
+        <strong>Ladrón de Flores (cortometraje)</strong>
+        <span>2025, Producción independiente (Chile)</span>
+        <small>&copy;2025 Jorge del Campo Andrade</small></a></li>
+      <li style="--ar:0.707;--nh:720px"><a href="usecase.html#work-kimitachi">
+        <img src="../img/thumb/2023_1_kimitachi_1.webp" width="509" height="720" loading="lazy" decoding="async" alt="">
+        <strong>El Niño y la Garza</strong>
+        <span>2023, Studio Ghibli</span>
+        <small>&copy;2023 Studio Ghibli</small></a></li>
+      <li style="--ar:2.388;--nh:720px"><a href="usecase.html#work-belle">
+        <img src="../img/thumb/2021_1_belle_1.webp" width="1719" height="720" loading="lazy" decoding="async" alt="">
+        <strong>Belle</strong>
+        <span>2021, Studio Chizu</span>
+        <small>&copy;2021 Studio Chizu</small></a></li>
+      <li style="--ar:1.815;--nh:720px"><a href="usecase.html#work-natsuzora">
+        <img src="../img/thumb/2019_2_natsuzora_1.webp" width="1307" height="720" loading="lazy" decoding="async" alt="">
+        <strong>Natsuzora</strong>
+        <span>2019, Sasayuri</span>
+        <small>&copy;NHK / Sasayuri</small></a></li>
+      <li style="--ar:0.707;--nh:720px"><a href="usecase.html#work-promare">
+        <img src="../img/thumb/2019_1_promare_1.webp" width="509" height="720" loading="lazy" decoding="async" alt="">
+        <strong>Promare</strong>
+        <span>2019, Trigger Inc.</span>
+        <small>&copy;TRIGGER, Kazuki Nakashima / XFLAG</small></a></li>
+      <li style="--ar:1.778;--nh:540px"><a href="usecase.html#work-wakaokami">
+        <img src="../img/thumb/2018_3_wakaokami_3.webp" width="960" height="540" loading="lazy" decoding="async" alt="">
+        <strong>OKKO'S Inn</strong>
+        <span>2018, DLE, Inc.</span>
+        <small>&copy;Hiroko Reijo, Asami, KODANSHA / WAKAOKAMI Project</small></a></li>
+      <li style="--ar:1.600;--nh:720px"><a href="usecase.html#work-modestheroes">
+        <img src="../img/thumb/2018_2_modestheroes_2.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+        <strong>Ponoc Short Films Theatre Volume 1 – Modest Heroes</strong>
+        <span>2018, Studio Ponoc</span>
+        <small>&copy;2018 STUDIO PONOC</small></a></li>
+      <li style="--ar:1.778;--nh:600px"><a href="usecase.html#work-ninjabatman">
+        <img src="../img/thumb/2018_1_ninjabatman_3.webp" width="1067" height="600" loading="lazy" decoding="async" alt="">
+        <strong>BATMAN NINJA</strong>
+        <span>2018, Kamikaze Douga</span>
+        <small>Batman y todos los personajes y elementos relacionados son marcas registradas de &copy;DC Comics y &copy;Warner Bros. Entertainment Inc.</small></a></li>
+      <li style="--ar:1.848;--nh:277px"><a href="usecase.html#work-dpoint">
+        <img src="../img/thumb/2017_2_dpoint.webp" width="512" height="277" loading="lazy" decoding="async" alt="">
+        <strong>Anuncio Publicitario: NTT DOCOMO d POINT</strong>
+        <span>2017, Studio Ponoc</span>
+        <small>&copy; STUDIO PONOC</small></a></li>
+      <li style="--ar:1.419;--nh:720px"><a href="usecase.html#work-mary">
+        <img src="../img/thumb/2017_1_mary_2.webp" width="1022" height="720" loading="lazy" decoding="async" alt="">
+        <strong>Mary and The Witch's Flower</strong>
+        <span>2017, Studio Ponoc</span>
+        <small>&copy;2017 M.F.P.</small></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="toy" id="timesheet" data-frame="Fotograma {f}" data-draw="Dibujo {n}" data-hold="se mantiene">
+  <div class="toy_text">
+    <h2>Completa la planilla de exposición</h2>
+    <p>Hay ocho dibujos. Pon un número en un fotograma y se mostrará ese dibujo. Un fotograma vacío mantiene el anterior. Los dibujos no cambian, solo cambia el tiempo.</p>
+    <div class="toy_presets" role="group" aria-label="Tiempos">
+      <button type="button" data-preset="1">A unos</button>
+      <button type="button" data-preset="2" aria-pressed="true">A doses</button>
+      <button type="button" data-preset="3">A treses</button>
+      <button type="button" data-preset="4">Acelerar y frenar</button>
+    </div>
+  </div>
+  <div class="toy_screen">
+    <canvas aria-hidden="true"></canvas>
+    <button class="toy_play" type="button" data-play="Reproducir" data-stop="Detener">Detener</button>
+  </div>
+  <div class="toy_draws" role="group" aria-label="Elige el dibujo que vas a colocar" data-clear="Borrar"></div>
+  <div class="toy_sheet" role="group" aria-label="Planilla de exposición, 24 fotogramas (un segundo)" dir="ltr"></div>
+</section>
+
+<section class="down" id="download">
+  <div class="down_main">
+    <h2>Clic aquí para descargar</h2>
+    <div class="jump">
+      <canvas data-actor="jump" aria-hidden="true"></canvas>
+      <a class="cel cel-xl" href="download/opentoonz.html">Descargar OpenToonz</a>
+    </div>
+    <p class="down_note">Versión estable v1.8. Gratis, para Windows y macOS</p>
+  </div>
+  <div class="down_tools">
+    <h3>Las otras herramientas</h3>
+    <ul>
+      <li style="--tone:#7c86e8"><a href="download/gts.html"><strong>GTS</strong><span>Escaneo secuencial de dibujos de animación</span></a></li>
+      <li style="--tone:#f0705a"><a href="https://github.com/opentoonz/dwango_opentoonz_plugins"><strong>Efectos</strong><span>Plug-ins de efectos desarrollados por Dwango</span></a></li>
+      <li style="--tone:#6cc7cf"><a href="download/kumoworks.html"><strong>KumoWorks</strong><span>Genera nubes a partir de una silueta dibujada</span></a></li>
+      <li style="--tone:#fff0b8"><a href="download/iwawarper.html"><strong>IwaWarper</strong><span>Deforma texturas para que sigan los dibujos</span></a></li>
+      <li style="--tone:#b9cdd9"><a href="download/xdts_viewer.html"><strong>XDTS Viewer</strong><span>Muestra archivos XDTS como una planilla de papel</span></a></li>
+      <li style="--tone:#7fa8ea"><a href="download/ppm.html"><strong>PPM</strong><span>Gestiona el progreso de una producción</span></a></li>
+      <li style="--tone:#86c98a"><a href="https://open-anime-tools.github.io/"><strong>Open-Prompted Anime Tools</strong><span>Herramientas de IA abiertas para animación</span></a></li>
+    </ul>
+    <p class="note">※ GTS sólo está disponible para Windows.</p>
+  </div>
+  <div class="down_docs">
+    <div>
+      <h3>Para usuarios</h3>
+      <ul>
+        <li>Manual de inicio de OpenToonz: <a href="../document/OpenToonzスタートアップマニュアル_導入編.pdf">Introducción</a> <a href="../document/OpenToonzスタートアップマニュアル_仕上編.pdf">Inknpaint</a> (PDF) (en japonés)</li>
+        <li><a href="../document/GTS取扱説明書-2.5.0.pdf">Manual de inicio de GTS</a> (PDF) (en japonés)</li>
+        <li><a href="https://github.com/opentoonz/opentoonz_plugin_utility/tree/master/doc">Manual de instalación de los plug-ins de efectos</a> (en japonés)</li>
+        <li><a href="https://github.com/opentoonz/dwango_opentoonz_plugins/tree/master/doc">Manual para los plug-ins de efectos desarrollados por DWANGO</a> (en japonés)</li>
+        <li><a href="https://groups.google.com/forum/#!forum/opentoonz_en">Comunidad para usuarios de habla inglesa.</a></li>
+        <li><a href="download/sample.html">Data de muestra</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Para desarrolladores</h3>
+      <ul>
+        <li><a href="https://github.com/opentoonz/opentoonz">Repositorio en GitHub</a></li>
+        <li><a href="https://github.com/opentoonz/plugin_sdk">Procedimientos para el desarrollo de plug-ins de efectos</a></li>
+        <li><a href="https://github.com/opentoonz/opentoonz/issues">Foro para desarrolladores</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <h2>FAQ</h2>
+  <div>
+  <details open>
+    <summary>¿Cuál es la configuración de hardware recomendada?.</summary>
+    <div class="answer">
+      <p>Los requerimientos para utilizar OpenToonz de forma confortable son los siguientes:</p>
+      <div class="os_pair">
+      <div>
+      <h3>Windows</h3>
+      <ul>
+      <li>Microsoft Windows 7 SP1/8.1/10 de 64 bits.</li>
+      <li>Procesador Intel Core de la serie 'i'.</li>
+      <li>Memoria RAM de 4GB o superior.</li>
+      <li>Espacio de almacenamiento de 500 MB o superior.</li>
+      <li>Monitor con resolución de 1280 x 1024 o superior.</li>
+      </ul>
+      </div>
+      <div>
+      <h3>macOS</h3>
+      <ul>
+      <li>macOS 10.14 (Mojave) o superior.</li>
+      <li>Procesador Intel Core de la serie 'i'.</li>
+      <li>Memoria RAM de 4GB o superior.</li>
+      <li>Espacio de almacenamiento de 500 MB o superior.</li>
+      <li>Monitor con resolución de 1280 x 1024 o superior.</li>
+      </ul>
+      </div>
+      </div>
+      <p>Los requerimientos para utilizar GTS de forma confortable son los siguientes:</p>
+      <ul>
+      <li>Microsoft Windows 7 SP1/8.1/10</li>
+      <li>Procesador Intel Core de la serie 'i'.</li>
+      <li>Memoria RAM de 2GB o superior.</li>
+      <li>Espacio de almacenamiento de 8 MB o superior.</li>
+      <li>Escaner compatible con el estándar TWAIN (incluyendo su correspondiente controlador)<br>※Se recomienda el EPSON DS-50000.
+      </li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary>¿Qué se debe hacer si se encuentra un defecto o problema?</summary>
+    <div class="answer">
+      <p>Existe <a href="https://groups.google.com/forum/#!forum/opentoonz_en">un grupo de Google</a> de OpenToonz, donde los usuarios puedan dar solución a sus problemas. Es posible unirse a este grupo para solicitar mejoras, reportar errores y discutir de variados temas con otros usuarios.</p>
+      <p>Además, también existe <a href="https://github.com/opentoonz/opentoonz/issues">un foro</a> para desarrolladores e invertigadores gráficos en GitHub. Allí es posible exponer temas relacionados con el desarrollo del programa.</p>
+    </div>
+  </details>
+  <details>
+    <summary>¿Es posible realizarles una entrevista?</summary>
+    <div class="answer">
+      <p>Muchas gracias por su interés en OpenToonz. Si desea solicitar una entrevista, por favor contactarse a través de:</p>
+      <p><a href="mailto:dwango-contact@dwango.co.jp">dwango-contact@dwango.co.jp</a></p>
+      <p>Esta dirección es exclusivamente para contactos de medios de comunicación. No se responderán solicitudes provenientes de otras fuentes. Apreciamos su comprensión.</p>
+    </div>
+  </details>
+  </div>
+</section>
+</main>
+<footer class="foot" id="foot">
+  <canvas class="foot_art" data-actor="iris" data-end="Fin" aria-hidden="true"></canvas>
+  <div class="foot_in">
+    <ul class="foot_links">
+      <li><a href="#about">Acerca de</a></li>
+      <li><a href="#point">Características</a></li>
+      <li><a href="#function">Funciones</a></li>
+      <li><a href="usecase.html">Casos de Estudio</a></li>
+      <li><a href="#download">Descargar</a></li>
+      <li><a href="#faq">FAQs</a></li>
+    </ul>
+    <ul class="foot_langs">
+      <li><a href="../index.html" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="../e/index.html" hreflang="en" lang="en">English</a></li>
+      <li><a href="../es/index.html" hreflang="es" lang="es" aria-current="true">Español</a></li>
+      <li><a href="../fa/index.html" hreflang="fa" lang="fa">فارسی</a></li>
+    </ul>
+    <ul class="foot_links">
+      <li><a href="https://github.com/opentoonz/opentoonz">GitHub</a></li>
+      <li><a href="https://twitter.com/hashtag/opentoonz">#opentoonz</a></li>
+      <li><a href="https://www.facebook.com/share.php?u=https://opentoonz.github.io/es/" rel="nofollow">Compartir: Facebook</a></li>
+      <li><a href="https://twitter.com/share?text=OpenToonz&amp;url=https://opentoonz.github.io/es/&amp;hashtags=opentoonz" rel="nofollow">Compartir: X</a></li>
+      <li><a href="http://dwango.co.jp/">COMPANY</a></li>
+      <li><a href="#">ARRIBA</a></li>
+    </ul>
+    <p class="foot_copy">&copy; DWANGO Co., Ltd.</p>
+  </div>
+</footer>
+<a href="../../" style="position:fixed;z-index:9999;left:8px;bottom:8px;padding:4px 10px;background:#fff;color:#14201a;border:2px solid #14201a;border-radius:6px;font:600 13px/1.4 system-ui,sans-serif;text-decoration:none">Unofficial preview</a></body>
+</html>

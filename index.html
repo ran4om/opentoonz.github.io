@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>OpenToonz website proposal: preview</title>
+<style>
+:root{--ink:#14201a;--paper:#fbfdf9;--rule:#cfdccf;--link:#2a6f35}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:40px 16px 80px}h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 12px}
+h2{font-size:24px;line-height:1.25;margin:0 0 6px}p{max-width:68ch;margin:0 0 12px}section{border-top:2px solid var(--ink);margin-top:40px;padding-top:20px}
+a{color:var(--link)}ul{padding-left:20px;max-width:68ch}.go a{display:inline-block;margin:0 18px 8px 0;font-weight:600}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}.phones{grid-template-columns:repeat(4,minmax(0,1fr))}
+figure{margin:0}img{width:100%;height:auto;display:block;border:1px solid var(--rule)}figcaption{font-size:14px;margin-top:4px}
+@media(max-width:640px){.pair{grid-template-columns:minmax(0,1fr)}.phones{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body><main>
+<h1>OpenToonz website proposal</h1>
+<p>Unofficial preview of <a href="https://github.com/opentoonz/opentoonz.github.io/pull/113">pull request 113</a>, split into parts that can be accepted separately. The official site is <a href="https://opentoonz.github.io/">opentoonz.github.io</a>.</p>
+
+<section><h2>Small fixes, same design</h2>
+<p>Three independent branches. The pages look the same as today.</p>
+<p class="go"><a href="fixes/e/index.html">Home</a><a href="fixes/e/download/opentoonz.html">Download page</a><a href="fixes/usecase.html#2023year">Japanese Productions, 2023</a></p>
+<ul>
+<li><a href="https://github.com/ran4om/opentoonz.github.io/compare/master...fix-dead-stylesheets">Remove stylesheet links that no longer work</a>: 28 files, 84 deletions.</li>
+<li><a href="https://github.com/ran4om/opentoonz.github.io/compare/master...fix-usecase-links">Add the missing 2023 heading in Japanese</a>: 1 file, 4 additions, 1 deletion.</li>
+<li><a href="https://github.com/ran4om/opentoonz.github.io/compare/master...remove-universal-analytics">Remove the Universal Analytics script</a>: 16 files, 170 deletions.</li>
+</ul>
+<div class="pair"><figure><img src="shots/dl-before.webp" alt="Download page today" width="1280" height="800" loading="lazy"><figcaption>Download page today</figcaption></figure><figure><img src="shots/dl-fixes.webp" alt="Download page with the fixes" width="1280" height="800" loading="lazy"><figcaption>Download page with the fixes</figcaption></figure></div></section>
+
+<section><h2>Redesign with the original wording</h2>
+<p>New layout and artwork. The Japanese, English and Spanish pages keep the project's own text apart from a few labels and the Spanish PPM page, which was still in English. Strings that were still English on the Persian pages are translated and need a native reader. No files are deleted.</p>
+<p class="go"><a href="redesign/index.html">日本語</a><a href="redesign/e/index.html">English</a><a href="redesign/es/index.html">Español</a><a href="redesign/fa/index.html">فارسی</a><a href="https://github.com/ran4om/opentoonz.github.io/compare/master...redesign-original-wording">Diff: 52 files</a></p>
+<div class="pair"><figure><img src="shots/home-before.webp" alt="Home page today" width="1280" height="800" loading="lazy"><figcaption>Home page today</figcaption></figure><figure><img src="shots/home-after.webp" alt="Home page, redesigned" width="1280" height="800" loading="lazy"><figcaption>Home page, redesigned</figcaption></figure><figure><img src="shots/dl-before.webp" alt="Download page today" width="1280" height="800" loading="lazy"><figcaption>Download page today</figcaption></figure><figure><img src="shots/dl-after.webp" alt="Download page, redesigned" width="1280" height="800" loading="lazy"><figcaption>Download page, redesigned</figcaption></figure></div>
+<div class="pair phones"><figure><img src="shots/phone-home-before.webp" alt="Phone, today" width="390" height="844" loading="lazy"><figcaption>Phone, today</figcaption></figure><figure><img src="shots/phone-home-after.webp" alt="Phone, redesigned" width="390" height="844" loading="lazy"><figcaption>Phone, redesigned</figcaption></figure><figure><img src="shots/phone-dl-before.webp" alt="Phone, today" width="390" height="844" loading="lazy"><figcaption>Phone, today</figcaption></figure><figure><img src="shots/phone-dl-after.webp" alt="Phone, redesigned" width="390" height="844" loading="lazy"><figcaption>Phone, redesigned</figcaption></figure></div></section>
+
+<section><h2>Pull request 113 as submitted</h2>
+<p>The same design with rewritten text in all four languages and 279 unused files removed.</p>
+<p class="go"><a href="pr113/index.html">日本語</a><a href="pr113/e/index.html">English</a><a href="pr113/es/index.html">Español</a><a href="pr113/fa/index.html">فارسی</a><a href="https://github.com/opentoonz/opentoonz.github.io/pull/113/files">Diff: 331 files</a></p></section>
+</main></body></html>

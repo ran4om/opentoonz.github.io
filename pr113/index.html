@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head><meta name="robots" content="noindex">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenToonz | 無料の2Dアニメーション制作ソフト</title>
+  <meta name="description" content="OpenToonzは無料のオープンソース2Dアニメーション制作ソフトです。WindowsとmacOSに対応し、作画から仕上、撮影まで行えます。">
+  <meta name="theme-color" content="#4fae48">
+  <link rel="canonical" href="https://opentoonz.github.io/">
+  <link rel="alternate" hreflang="ja" href="https://opentoonz.github.io/">
+  <link rel="alternate" hreflang="en" href="https://opentoonz.github.io/e/">
+  <link rel="alternate" hreflang="es" href="https://opentoonz.github.io/es/">
+  <link rel="alternate" hreflang="fa" href="https://opentoonz.github.io/fa/">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="img/favicon.ico">
+  <meta property="og:title" content="OpenToonz | 無料の2Dアニメーション制作ソフト">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="OpenToonzは無料のオープンソース2Dアニメーション制作ソフトです。WindowsとmacOSに対応し、作画から仕上、撮影まで行えます。">
+  <meta property="og:url" content="https://opentoonz.github.io/">
+  <meta property="og:image" content="https://opentoonz.github.io/img/ogp.jpg">
+  <meta property="og:site_name" content="OpenToonz">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+1:wght@400;500;700&family=Yusei+Magic&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script defer src="js/peg.js"></script>
+  <script defer src="js/stage.js"></script>
+  <script defer src="js/site.js"></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="bar">
+  <a class="bar_logo" href="./index.html"><img src="img/logo.svg" width="85" height="85" alt=""><span>OpenToonz</span></a>
+  <nav class="bar_nav" id="menu" aria-label="メニュー">
+    <ul class="bar_links">
+      <li><a href="#about">OpenToonzとは</a></li>
+      <li><a href="#point">特徴</a></li>
+      <li><a href="#function">機能紹介</a></li>
+      <li><a href="usecase.html">採用事例</a></li>
+      <li><a href="#download">ダウンロード</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <ul class="bar_langs" aria-label="言語">
+      <li><a href="index.html" hreflang="ja" lang="ja" aria-current="true" data-hint="このサイトは日本語でもご覧いただけます。" data-go="日本語で見る" data-close="閉じる">日本語</a></li>
+      <li><a href="e/index.html" hreflang="en" lang="en" data-hint="This site is also available in English." data-go="View in English" data-close="Close">English</a></li>
+      <li><a href="es/index.html" hreflang="es" lang="es" data-hint="Este sitio también está disponible en español." data-go="Ver en español" data-close="Cerrar">Español</a></li>
+      <li><a href="fa/index.html" hreflang="fa" lang="fa" data-hint="این سایت به فارسی هم در دسترس است." data-go="مشاهده به فارسی" data-close="بستن">فارسی</a></li>
+    </ul>
+  </nav>
+  <a class="bar_menu" href="#foot" data-close="閉じる">メニュー</a>
+</header>
+<main id="main">
+<section class="hero">
+  <canvas class="hero_art" aria-hidden="true"></canvas>
+  <h1 class="hero_title" dir="ltr" aria-label="OpenToonz"><span class="word" aria-hidden="true"><span>O</span><span>p</span><span>e</span><span>n</span></span><span class="word" aria-hidden="true"><span>T</span><span>o</span><span>o</span><span>n</span><span>z</span></span></h1>
+  <div class="hero_base">
+    <p class="hero_tag">皆で開発して、皆で創る<small>オープンソースのアニメーション制作ソフトウェア</small></p>
+    <div class="hero_cta">
+      <a class="cel" href="download/opentoonz.html" data-os>ダウンロード</a>
+      <span>無料・Windows / macOS 対応</span>
+    </div>
+    <p class="hero_note" aria-hidden="true">文字をタップすると、そこへジャンプ</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="holes" aria-hidden="true"><i></i><i></i><i></i></div>
+  <h2>OpenToonzとは</h2>
+  <div class="about_lead">
+    <p class="big">2Dアニメーション制作<wbr>ソフトウェアです。</p>
+    <p>OpenToonzのもとになったのは、イタリアのDigital Video社が開発した「Toonz」です。株式会社スタジオジブリが自社の制作に合わせて改良し、長年使ってきました。ドワンゴは両社の協力を得て、OpenToonzプロジェクトを立ち上げました。</p>
+  </div>
+  <ul class="about_more">
+    <li>商用・非商用を問わず、どなたでも無料で使えます。</li>
+    <li>ソースコードは自由に改変できます。</li>
+    <li>映像表現の研究とアニメ制作の現場をつなぐことを目指しています。</li>
+  </ul>
+</section>
+
+<section class="point" id="point">
+  <h2>特徴</h2>
+  <canvas class="stroll" aria-hidden="true"></canvas>
+  <div class="point_grid">
+    <article>
+      <h3>スタジオジブリでの使用実績</h3>
+      <p>スタジオジブリでは「もののけ姫」の一部のカットで初めて「Toonz」を使い、以後、ほぼすべての作品の仕上、色指定、撮影※に活用しています。「借りぐらしのアリエッティ」以降は、制作スタイルに合わせて社内でも改良を重ねてきました。</p>
+      <p class="note">※ 手描きの絵をスキャンしてから、最終的な画面を組み上げるまでの工程です。</p>
+    </article>
+    <article>
+      <h3>無料のオープンソースソフト</h3>
+      <p>プロの制作現場でも、個人制作や学校の授業でも、無料で使えます。ライセンス※に基づき、ソースコードも自由に改変できます。</p>
+      <p class="note">※ ソフトウェア（インストーラー）のライセンスはOpenToonz利用規約をご参照ください。ソースコードは修正BSDライセンスで公開しています。</p>
+    </article>
+    <article>
+      <h3>制作現場の声から生まれた機能</h3>
+      <p>スタジオジブリが社内で開発したアニメーション専用のスキャンツール「GTS」など、現場の声をもとに改良を重ねた独自の機能を紹介します。</p>
+    </article>
+    <article>
+      <h3>エフェクト開発キット（SDK）</h3>
+      <p>ドワンゴが開発した画像処理用のプラグインエフェクトSDKを使えば、どなたでもOpenToonzにエフェクトを追加できます。映像表現の研究成果をプラグインとして公開すれば、制作現場の反応をすぐに得られます。</p>
+    </article>
+  </div>
+</section>
+
+<section class="shot" id="function">
+  <div class="shot_stage">
+    <canvas role="img" aria-label="歩くキャラクターの1カットが、ラフ、スキャン、ペイント、撮影、エフェクトを経て上映されるまでのアニメーション"></canvas>
+    <ol class="xsheet">
+      <li><a href="#step-draw">作画</a></li>
+      <li><a href="#step-scan">スキャン</a></li>
+      <li><a href="#step-paint">ペイント</a></li>
+      <li><a href="#step-comp">撮影</a></li>
+      <li><a href="#effect">エフェクト</a></li>
+      <li><a href="#step-show">上映</a></li>
+    </ol>
+    <button class="cue" type="button" aria-pressed="false" aria-label="2巻目に切り替える" tabindex="-1"></button>
+  </div>
+  <div class="shot_steps">
+    <div class="step step-title" id="step-draw" data-p="0.35">
+      <h2>機能紹介</h2>
+      <button class="onion" type="button" aria-pressed="false">オニオンスキン</button>
+    </div>
+    <article class="step sheet" id="step-scan" data-p="1.5">
+      <h3>スタジオジブリが社内開発したスキャンツール「GTS」</h3>
+      <ul>
+        <li>動画番号に合わせて連番スキャン</li>
+        <li>４タイプのスキャンに対応（白黒／カラー、２値化の有／無）</li>
+        <li>スキャン設定を保存して、カットの一部を同じ条件で再スキャン</li>
+        <li>TWAIN規格に対応</li>
+      </ul>
+      <img src="img/function_img01.png" width="510" height="262" loading="lazy" decoding="async" alt="スキャンした鉛筆画と処理後の線画">
+    </article>
+    <article class="step sheet" id="step-paint" data-p="2.55">
+      <h3>デジタルペイント</h3>
+      <ul>
+        <li>アンチエイリアスのかかった描線に対応</li>
+        <li>絵とパレットが別々なので、仮色で塗って後から色を変更可能</li>
+        <li>高解像度の作画データでも軽い動作</li>
+      </ul>
+      <div class="paints" role="group" aria-label="色を選んで塗り替える">
+        <button type="button" data-paint="#ffc93c|#e8982a|#e8452c" style="--c:#ffc93c;--s:#e8982a" aria-pressed="true"><span>黄</span></button>
+        <button type="button" data-paint="#ff9fb2|#e06b8b|#2f7fd8" style="--c:#ff9fb2;--s:#e06b8b" aria-pressed="false"><span>桃</span></button>
+        <button type="button" data-paint="#8fd3f0|#55a4d3|#e8452c" style="--c:#8fd3f0;--s:#55a4d3" aria-pressed="false"><span>空色</span></button>
+        <button type="button" data-paint="#a9dc6c|#6fae45|#7a4fd0" style="--c:#a9dc6c;--s:#6fae45" aria-pressed="false"><span>若草</span></button>
+        <button type="button" data-paint="#ffffff|#d5e4d8|#e8452c" style="--c:#ffffff;--s:#d5e4d8" aria-pressed="false"><span>紙の白</span></button>
+      </div>
+      <img src="img/function_img02.png" width="428" height="279" loading="lazy" decoding="async" alt="キャラクターの配色とパレット編集画面">
+    </article>
+    <article class="step sheet" id="step-comp" data-p="3.92">
+      <h3>撮影</h3>
+      <ul>
+        <li>タイムシートで作業</li>
+        <li>ノードツリーを使ったGUIでエフェクトを簡単に合成</li>
+        <li>解像度（dpi）に応じて、mmなどの単位で画像を実寸表示</li>
+        <li>プラグインでエフェクトを追加</li>
+      </ul>
+      <img src="img/function_img03.png" width="400" height="331" loading="lazy" decoding="async" alt="タイムシートと、その下に並ぶエフェクトのノード">
+    </article>
+    <article class="step sheet" id="effect" data-p="4.06">
+      <h2>エフェクト</h2>
+      <p>ドワンゴの研究チームがプラグインエフェクトSDKで開発したエフェクトです。ディープラーニングで絵の画風を自動変換したり、デジタル化以前の作品に見られるケレン味のある入射光を再現したりできます。</p>
+      <h3>画風の変換</h3>
+      <img src="img/effect_img01.png" width="455" height="276" loading="lazy" decoding="async" alt="雲の写真を背景画のタッチに変換した例">
+    </article>
+    <article class="step sheet" id="step-light" data-p="4.56">
+      <h3>入射光表現</h3>
+      <img src="img/effect_img02.png" width="292" height="276" loading="lazy" decoding="async" alt="人物の顔に光が差し込む様子">
+    </article>
+    <article class="step sheet" id="step-glass" data-p="4.8">
+      <h3>波ガラス表現</h3>
+      <img src="img/effect_img03.png" width="292" height="276" loading="lazy" decoding="async" alt="波ガラス越しのようにゆがんだ人物">
+    </article>
+    <article class="step sheet" id="step-other" data-p="5.0">
+      <h3>その他</h3>
+      <ul>
+        <li>ラスター／ベクター両方の作画形式に対応</li>
+        <li>カラー2値TGAの連番画像とOpenToonz形式を相互変換し、従来のワークフローに対応</li>
+        <li>日本語ローカライズ済み</li>
+      </ul>
+      <img src="img/function_img04.png" width="403" height="278" loading="lazy" decoding="async" alt="日本語表示のメニュー">
+    </article>
+    <div class="step step-show" id="step-show" data-p="6"></div>
+  </div>
+</section>
+
+<section class="films" id="films">
+  <div class="films_head">
+    <h2>採用事例</h2>
+    <a class="more" href="usecase.html">採用事例をすべて見る</a>
+  </div>
+  <div class="reel" tabindex="0" role="group" aria-label="採用事例">
+    <ul>
+      <li style="--ar:1.861;--nh:720px"><a href="usecase.html#work-flowersthief">
+        <img src="img/thumb/2025_1_flowersthief_2.webp" width="1340" height="720" loading="lazy" decoding="async" alt="">
+        <strong>花泥棒 (短編映画)</strong>
+        <span>2025年, 独立制作</span>
+        <small>&copy;2025 Jorge del Campo Andrade</small></a></li>
+      <li style="--ar:0.707;--nh:720px"><a href="usecase.html#work-kimitachi">
+        <img src="img/thumb/2023_1_kimitachi_1.webp" width="509" height="720" loading="lazy" decoding="async" alt="">
+        <strong>君たちはどう生きるか</strong>
+        <span>2023年, スタジオジブリ</span>
+        <small>&copy;2023 Studio Ghibli</small></a></li>
+      <li style="--ar:2.388;--nh:720px"><a href="usecase.html#work-belle">
+        <img src="img/thumb/2021_1_belle_1.webp" width="1719" height="720" loading="lazy" decoding="async" alt="">
+        <strong>竜とそばかすの姫</strong>
+        <span>2021年, スタジオ地図</span>
+        <small>&copy;2021 スタジオ地図</small></a></li>
+      <li style="--ar:1.815;--nh:720px"><a href="usecase.html#work-natsuzora">
+        <img src="img/thumb/2019_2_natsuzora_1.webp" width="1307" height="720" loading="lazy" decoding="async" alt="">
+        <strong>なつぞら</strong>
+        <span>2019年, ササユリ</span>
+        <small>&copy;NHK／ササユリ</small></a></li>
+      <li style="--ar:0.707;--nh:720px"><a href="usecase.html#work-promare">
+        <img src="img/thumb/2019_1_promare_1.webp" width="509" height="720" loading="lazy" decoding="async" alt="">
+        <strong>プロメア</strong>
+        <span>2019年, トリガー</span>
+        <small>&copy;TRIGGER・中島かずき／XFLAG</small></a></li>
+      <li style="--ar:1.778;--nh:540px"><a href="usecase.html#work-wakaokami">
+        <img src="img/thumb/2018_3_wakaokami_3.webp" width="960" height="540" loading="lazy" decoding="async" alt="">
+        <strong>劇場版「若おかみは小学生！」</strong>
+        <span>2018年, DLE</span>
+        <small>&copy;令丈ヒロ子・亜沙美・講談社/若おかみは小学生！製作委員会</small></a></li>
+      <li style="--ar:1.600;--nh:720px"><a href="usecase.html#work-modestheroes">
+        <img src="img/thumb/2018_2_modestheroes_2.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+        <strong>ポノック短編劇場「ちいさな英雄－カニとタマゴと透明人間－」</strong>
+        <span>2018年, スタジオポノック</span>
+        <small>&copy;2018 STUDIO PONOC</small></a></li>
+      <li style="--ar:1.778;--nh:600px"><a href="usecase.html#work-ninjabatman">
+        <img src="img/thumb/2018_1_ninjabatman_3.webp" width="1067" height="600" loading="lazy" decoding="async" alt="">
+        <strong>ニンジャバットマン</strong>
+        <span>2018年, 神風動画</span>
+        <small>Batman and all related characters and elements are trademarks of &copy; DC Comics. and &copy; Warner Bros. Japan LLC</small></a></li>
+      <li style="--ar:1.848;--nh:277px"><a href="usecase.html#work-dpoint">
+        <img src="img/thumb/2017_2_dpoint.webp" width="512" height="277" loading="lazy" decoding="async" alt="">
+        <strong>「メアリと魔女の花」×dポイントキャンペーンCM「ポインコって飛べるの…?!」篇</strong>
+        <span>2017年, スタジオポノック</span>
+        <small>&copy; STUDIO PONOC</small></a></li>
+      <li style="--ar:1.419;--nh:720px"><a href="usecase.html#work-mary">
+        <img src="img/thumb/2017_1_mary_2.webp" width="1022" height="720" loading="lazy" decoding="async" alt="">
+        <strong>メアリと魔女の花</strong>
+        <span>2017年, スタジオポノック</span>
+        <small>&copy;2017「メアリと魔女の花」製作委員会</small></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="toy" id="timesheet" data-frame="{f}コマ目" data-draw="動画 {n}" data-hold="止め">
+  <div class="toy_text">
+    <h2>タイムシートを打ってみる</h2>
+    <p>8枚の動画から1枚選んで、コマをタップ。空欄は直前の絵が続きます。同じ8枚でも、打ち方で動きが変わります。</p>
+    <div class="toy_presets" role="group" aria-label="打ち方">
+      <button type="button" data-preset="1">1コマ打ち</button>
+      <button type="button" data-preset="2" aria-pressed="true">2コマ打ち</button>
+      <button type="button" data-preset="3">3コマ打ち</button>
+      <button type="button" data-preset="4">タメツメ</button>
+    </div>
+  </div>
+  <div class="toy_screen">
+    <canvas aria-hidden="true"></canvas>
+    <button class="toy_play" type="button" data-play="再生" data-stop="停止">停止</button>
+  </div>
+  <div class="toy_draws" role="group" aria-label="置く動画を選ぶ" data-clear="消す"></div>
+  <div class="toy_sheet" role="group" aria-label="タイムシート、24コマ（1秒）" dir="ltr"></div>
+</section>
+
+<section class="down" id="download">
+  <div class="down_main">
+    <h2>ダウンロード</h2>
+    <div class="jump">
+      <canvas data-actor="jump" aria-hidden="true"></canvas>
+      <a class="cel cel-xl" href="download/opentoonz.html">OpenToonzをダウンロード</a>
+    </div>
+    <p class="down_note">安定版 v1.8・無料・Windows / macOS 対応</p>
+  </div>
+  <div class="down_tools">
+    <h3>その他のツール</h3>
+    <ul>
+      <li style="--tone:#7c86e8"><a href="download/gts.html"><strong>GTS</strong><span>動画番号に合わせて連番スキャン</span></a></li>
+      <li style="--tone:#f0705a"><a href="https://github.com/opentoonz/dwango_opentoonz_plugins"><strong>エフェクト</strong><span>ドワンゴが開発したプラグインエフェクト</span></a></li>
+      <li style="--tone:#6cc7cf"><a href="download/kumoworks.html"><strong>KumoWorks</strong><span>輪郭を描いて雲を生成</span></a></li>
+      <li style="--tone:#fff0b8"><a href="download/iwawarper.html"><strong>IwaWarper</strong><span>模様や質感を作画に合わせてゆがめる「ハリコミ」専用ツール</span></a></li>
+      <li style="--tone:#b9cdd9"><a href="download/xdts_viewer.html"><strong>XDTS Viewer</strong><span>XDTSファイルを紙のタイムシートのように表示</span></a></li>
+      <li style="--tone:#7fa8ea"><a href="download/ppm.html"><strong>PPM</strong><span>アニメーション制作の進捗を管理</span></a></li>
+      <li style="--tone:#86c98a"><a href="https://open-anime-tools.github.io/"><strong>Open-Prompted Anime Tools</strong><span>アニメ制作向けの公開AIツール群</span></a></li>
+    </ul>
+    <p class="note">※GTSはWindows版のみです。</p>
+  </div>
+  <div class="down_docs">
+    <div>
+      <h3>ユーザー向け</h3>
+      <ul>
+        <li>OpenToonzスタートアップマニュアル: <a href="document/OpenToonzスタートアップマニュアル_導入編.pdf">導入編</a> <a href="document/OpenToonzスタートアップマニュアル_仕上編.pdf">仕上編</a> (PDF)</li>
+        <li><a href="document/GTS取扱説明書-2.5.0.pdf">GTS マニュアル</a> (PDF)</li>
+        <li><a href="https://github.com/opentoonz/opentoonz_plugin_utility/tree/master/doc">エフェクトプラグインのインストールマニュアル</a></li>
+        <li><a href="https://github.com/opentoonz/dwango_opentoonz_plugins/tree/master/doc">ドワンゴ作成の各プラグインのマニュアル</a></li>
+        <li><a href="document/OpenToonzPencilTestKit_jp.zip">ペンシルテスト運用マニュアル＆設定ファイル (ZIP)</a></li>
+        <li><a href="https://groups.google.com/forum/#!forum/opentoonz">ユーザーコミュニティ</a></li>
+        <li><a href="download/sample.html">サンプルデータ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>開発者向け</h3>
+      <ul>
+        <li><a href="https://github.com/opentoonz/opentoonz">OpenToonz 本体の GitHub リポジトリ</a></li>
+        <li><a href="https://github.com/opentoonz/plugin_sdk">エフェクトプラグイン開発手順</a></li>
+        <li><a href="https://github.com/opentoonz/opentoonz/issues">開発者フォーラム</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <h2>FAQ</h2>
+  <div>
+  <details open>
+    <summary>推奨環境は？</summary>
+    <div class="answer">
+      <p>OpenToonzの推奨環境</p>
+      <div class="os_pair">
+      <div>
+      <h3>Windows</h3>
+      <ul>
+      <li>Microsoft Windows 7 SP1/8.1/10 (64bit必須)</li>
+      <li>Intel Core iシリーズ プロセッサ</li>
+      <li>4GB以上のメモリ</li>
+      <li>500MB以上のストレージ空き容量</li>
+      <li>1280×1024ピクセル以上の<br>解像度を持つディスプレイ</li>
+      </ul>
+      </div>
+      <div>
+      <h3>macOS</h3>
+      <ul>
+      <li>macOS 10.14 (Mojave) 以上 (必須)</li>
+      <li>Intel Core iシリーズ プロセッサ</li>
+      <li>4GB以上のメモリ</li>
+      <li>500MB以上のストレージ空き容量</li>
+      <li>1280×1024ピクセル以上の<br>解像度を持つディスプレイ</li>
+      </ul>
+      </div>
+      </div>
+      <p>GTSの推奨環境</p>
+      <ul>
+      <li>Microsoft Windows 7 SP1/8.1/10</li>
+      <li>Intel Core iシリーズ プロセッサ</li>
+      <li>2GB以上のメモリ</li>
+      <li>8MB以上のストレージ空き容量</li>
+      <li>TWAIN規格対応スキャナー（ドライバーソフトも含む）<br>※EPSON DS-50000を推奨しています。</li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary>不具合の報告や相談はどこでできますか？</summary>
+    <div class="answer">
+      <p>ユーザー向けの<a href="https://groups.google.com/forum/#!forum/opentoonz">Googleグループ</a>で、不具合の報告や機能改善のご要望、ユーザー同士の相談を受け付けています。</p>
+      <p>開発者・映像研究者向けのフォーラムは<a href="https://github.com/opentoonz/opentoonz/issues">GitHub</a>にあります。</p>
+      <p>開発に関する話題はこちらにお寄せください。</p>
+    </div>
+  </details>
+  <details>
+    <summary>取材の申し込み先は？</summary>
+    <div class="answer">
+      <p>取材のご依頼は、下記のアドレスにお送りください。</p>
+      <p><a href="mailto:dwango-contact@dwango.co.jp">dwango-contact@dwango.co.jp</a></p>
+      <p>報道関係者専用です。その他のお問い合わせにはお答えできません。</p>
+    </div>
+  </details>
+  </div>
+</section>
+</main>
+<footer class="foot" id="foot">
+  <canvas class="foot_art" data-actor="iris" data-end="おわり" aria-hidden="true"></canvas>
+  <div class="foot_in">
+    <ul class="foot_links">
+      <li><a href="#about">OpenToonzとは</a></li>
+      <li><a href="#point">特徴</a></li>
+      <li><a href="#function">機能紹介</a></li>
+      <li><a href="usecase.html">採用事例</a></li>
+      <li><a href="#download">ダウンロード</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <ul class="foot_langs">
+      <li><a href="index.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li>
+      <li><a href="e/index.html" hreflang="en" lang="en">English</a></li>
+      <li><a href="es/index.html" hreflang="es" lang="es">Español</a></li>
+      <li><a href="fa/index.html" hreflang="fa" lang="fa">فارسی</a></li>
+    </ul>
+    <ul class="foot_links">
+      <li><a href="https://github.com/opentoonz/opentoonz">GitHub</a></li>
+      <li><a href="https://twitter.com/hashtag/opentoonz">#opentoonz</a></li>
+      <li><a href="https://www.facebook.com/share.php?u=https://opentoonz.github.io/" rel="nofollow">共有: Facebook</a></li>
+      <li><a href="https://twitter.com/share?text=OpenToonz&amp;url=https://opentoonz.github.io/&amp;hashtags=opentoonz" rel="nofollow">共有: X</a></li>
+      <li><a href="http://dwango.co.jp/">会社情報</a></li>
+      <li><a href="#">ページ上部へ</a></li>
+    </ul>
+    <p class="foot_copy">&copy; DWANGO Co., Ltd.</p>
+  </div>
+</footer>
+<a href="../" style="position:fixed;z-index:9999;left:8px;bottom:8px;padding:4px 10px;background:#fff;color:#14201a;border:2px solid #14201a;border-radius:6px;font:600 13px/1.4 system-ui,sans-serif;text-decoration:none">Unofficial preview</a></body>
+</html>
